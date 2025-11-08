@@ -1,0 +1,460 @@
+/* ---------- General Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+  background-image: url("resume builder/web/image.png");
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+/* ---------- Section Titles ---------- */
+section h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #0072ff;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #00c6ff;
+  margin: 0.5rem auto;
+  border-radius: 2px;
+}
+
+/* ---------- About Section ---------- */
+.about-section {
+  padding: 3rem 1rem;
+  text-align: center;
+  background: white;
+}
+
+.about-section .profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #00c6ff;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.about-section .profile-pic:hover {
+  transform: scale(1.05);
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ---------- Skills Section ---------- */
+.skills-section {
+  padding: 3rem 1rem;
+  background: #e9f1ff;
+  text-align: center;
+}
+
+.skills-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skills-list li {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+
+.skills-list li:hover {
+  transform: translateY(-5px);
+}
+
+/* ---------- Projects Section ---------- */
+.projects-section {
+  padding: 3rem 1rem;
+  background: white;
+}
+
+.project-item {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.project-item h3 {
+  color: #0072ff;
+  margin-top: 2rem;
+}
+
+.project-image {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.project-image:hover {
+  transform: scale(1.03);
+}
+
+.project-item p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* ---------- Resume Section ---------- */
+.resume-section {
+  background: #e9f1ff;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.download-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  transform: translateY(-3px);
+}
+
+/* ---------- Contact Section ---------- */
+.contact-section {
+  padding: 3rem 1rem;
+  background: white;
+  text-align: center;
+}
+
+.contact-form label {
+  font-weight: bold;
+  color: #0072ff;
+}
+
+.contact-form span, 
+.contact-form span, 
+.contact-form SPan {
+  display: block;
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #0072ff;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  .skills-list {
+    flex-direction: column;
+  }
+  .project-image {
+    width: 100%;
+  }
+}
+/* ---------- Base Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------- Navbar ---------- */
+header {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.navbar h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  gap: 1.2rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #00c6ff;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  background: #2c2c2c;
+  color: #fff;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 500px;
+  margin: 0 auto 1.5rem;
+}
+
+.hero-content .btn {
+  background: #0072ff;
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero-content .btn:hover {
+  background: #00c6ff;
+}
+
+.hero-image img {
+  max-width: 250px;
+  border-radius: 10px;
+  margin-top: 1.5rem;
+}
+
+/* ---------- About Section ---------- */
+.about-section {
+  background: white;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about-section h2 {
+  color: #0072ff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #00c6ff;
+}
+
+.about-text p {
+  max-width: 600px;
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-secondary {
+  display: inline-block;
+  background: #0072ff;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #00c6ff;
+}
+
+/* ---------- Skills ---------- */
+.skills-section {
+  background: #e9f1ff;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+}
+
+.skills-list li {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+/* ---------- Projects ---------- */
+.projects-section {
+  background: white;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.project-item {
+  max-width: 800px;
+  margin: auto;
+}
+
+.project-item h3 {
+  color: #0072ff;
+  margin-top: 2rem;
+}
+
+.project-image {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition:all 0.5s ease-in-out;
+}
+
+  
+
+
+
+/* ---------- Contact ---------- */
+.contact-section {
+  background: #f9f9f9;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}
+
+.flip{
+    width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition:all 0.5s ease-in-out;
+}
+img:hover{ 
+     transform: scale(1.03);
+
+ } 
+
+
+
